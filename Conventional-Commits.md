@@ -1,5 +1,10 @@
 Using conventional commits is part of coding best practices. They help standardize how we track changes to our repository. They are required to be recognized by semantic versioning and compiling our automatic changelog.
 
+|  x  | foo | bar |
+| --- | --- | --- |
+| baz | a   | b   |
+| zab | c   | d   |
+
 | tag | description | what it does |
 |---|----|---|---|
 | feat | Features | increments version 0.X.0 |
