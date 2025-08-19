@@ -1,27 +1,24 @@
 Using conventional commits is part of coding best practices. They help standardize how we track changes to our repository. They are required to be recognized by semantic versioning and compiling our automatic changelog.
 
+| tag | description | what it does |
+| ----- | ------- | ------ | ------ |
+| feat | Features | increments version 0.X.0 |
+| fix | Bug fix | increments version 0.0.X |
+| docs | Documentation | no version change |
+| style | Style fix | no version change|
+| refactor | Code refactoring | no version change |
+| perf | Performance improvements | no version change |
+| test | Changes or new tests | no version change|
+| build | Builds | no version change |
+| ci | Changes/new CI | no version change |
+| chore | Other changes | no version change |
+| revert | Revert to previous commit | no version change |
 
-| tag | description | what it does|
-| ----- |-------|------|------|
-| feat | Features | increments version 0.X.0|
-|fix | Bug fix | increments version 0.0.X|
-|docs | Documentation| no version change|
-|style | Style fix | no version change|
-|refactor | Code refactoring |no version change|
-|perf | Performance improvements | no version change|
-|test | Changes or new tests | no version change|
-|build | Builds | no version change|
-| ci | Changes/new CI | no version change|
-| chore| Other changes | no version change|
-|revert| Revert to previous commit| no version change|
-
-
-for example, a basic commit for a feature may look like this:
-git commit -am "feat: Now able to self-serve ice cream."
+For example, a basic commit for a feature may look like this:
+git commit -am "feat: New feature added."
 
 This is a great start; however, we want to add details to these commits to further clarify and link them to their area of relevance.
 Detailed conventional commits are formatted as: <tag>(<detail>): <Title>
-Suitable details include: driver core plotting tests and more.
 
 An example of how your detailed commit might look is:
 git commit -am "fix(driver): Stanford830 spark_xy property incorrect return type fixed."
