@@ -1,6 +1,6 @@
 ## Git Submodules
 
-Git submodules are a way to include one Git repository inside another. They’re typically used when you want to include an external project in your repository while keeping the submodule version history separate.
+Git submodules are a way to include Git repositories inside another. They’re typically used when you want to include an external project in your repository while keeping the submodule version history separate.
 
 When you add a submodule, your main repository points to that specific commit in the submodule’s repository. That version stays fixed unless you manually update the submodule reference (in the .gitmodules file).
 
