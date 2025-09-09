@@ -22,6 +22,6 @@ This line will allow to automatically pull and update the submodules as well.
 
 Note: git submodule init and git submodule update must be run first after cloning the main repository to set up and fetch the submodules. Once the submodules have been initialized, any pulls or fetches (if submodule.recurse is set to true) will automatically update the submodules all at once
 
-##### First-Time Installation
+**First-Time Installation
 
 To install the qick-dawg libraries for the first time, follow the instructions in the Jupyter notebook link: [QICK-DAWG Installation Guide](https://github.com/sandialabs/qick-dawg/blob/submodule/installation/Install_Packages.ipynb)
