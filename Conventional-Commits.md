@@ -16,7 +16,7 @@ Using conventional commits is part of coding best practices. They help standardi
 | revert | Revert to previous commit | no version change |
 
 For example, a basic commit for a feature may look like this:
-git commit -am "feat: New feature added."
+git commit -m "feat: New feature added."
 
 This is a great start; however, we want to add details to these commits to further clarify and link them to their area of relevance.
 Detailed conventional commits are formatted as: <tag>(<detail>): <Title>
